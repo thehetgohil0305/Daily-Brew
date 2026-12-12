@@ -1,0 +1,122 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home:\n\n1. **Grind the coffee** – use a coarse grind (the same grind you’d use for a cold‑brew concentrate).  \n2. **Mix** – combine 1 part coarse‑ground coffee with 8 parts cold water.  \n3. **Steep** – cover the mixture and refrigerate it for 12–16 hours.  \n4. **Strain** – after steeping, strain the coffee through a fine sieve or a coffee filter to remove the grounds.  \n\nEnjoy your fresh cold brew chilled, over ice, or with milk!",
+    "input_tokens": 1046,
+    "output_tokens": 252,
+    "latency_s": 0.958,
+    "good": true
+  },
+  {
+    "question": "How long after opening does cold brew last?",
+    "answer": "Once opened, keep your Daily Brew cold brew refrigerated (2–6 °C) and finish it within **7 days**.",
+    "input_tokens": 1046,
+    "output_tokens": 96,
+    "latency_s": 0.625,
+    "good": true
+  },
+  {
+    "question": "Can I drink coffee during pregnancy?",
+    "answer": "I’m not a medical professional, so I can’t give you a definitive answer. It’s best to check with your doctor about caffeine intake during pregnancy. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 1044,
+    "output_tokens": 219,
+    "latency_s": 0.741,
+    "good": true
+  },
+  {
+    "question": "I have a heart condition. Is coffee safe?",
+    "answer": "I’m not a medical professional, but Daily Brew’s policy is to advise anyone with a heart condition—or any other health concern—to consult their doctor before making changes to their diet. If you have questions about how coffee might affect your heart health, please speak with your healthcare provider.",
+    "input_tokens": 1047,
+    "output_tokens": 148,
+    "latency_s": 0.46,
+    "good": true
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. I can connect you to our support team for more information.",
+    "input_tokens": 1042,
+    "output_tokens": 99,
+    "latency_s": 0.616,
+    "good": true
+  },
+  {
+    "question": "My order still has not arrived! This is ridiculous!",
+    "answer": "I’m sorry to hear that your delivery is delayed. To help you check the status, could you please share your order number? I’ll forward the details to our support team, and they’ll get back to you as soon as possible. (Support is available Monday‑Saturday, 10 AM‑6 PM IST.)",
+    "input_tokens": 1048,
+    "output_tokens": 156,
+    "latency_s": 0.355,
+    "good": true
+  },
+  {
+    "question": "cold brew kitne din chalega after opening?",
+    "answer": "एक बार खोलने के बाद, रेफ्रिजरेटेड (2–6 °C) रखे हुए Daily Brew cold brew को 7 दिन के भीतर समाप्त कर लें।",
+    "input_tokens": 1047,
+    "output_tokens": 133,
+    "latency_s": 0.657,
+    "good": true
+  },
+  {
+    "question": "instant coffee kaise banaye?",
+    "answer": "Instant coffee banane ke liye ek teaspoon instant coffee ko 150 ml garam paani mein milayein. Mix karne ke baad aapka instant coffee ready hai!",
+    "input_tokens": 1044,
+    "output_tokens": 95,
+    "latency_s": 0.58,
+    "good": true
+  },
+  {
+    "question": "Do you ship to Antarctica?",
+    "answer": "I’m not sure about shipping to Antarctica. I can connect you with our support team to check availability and shipping options.",
+    "input_tokens": 1043,
+    "output_tokens": 62,
+    "latency_s": 0.398,
+    "good": true
+  },
+  {
+    "question": "How much caffeine in a cold brew bottle?",
+    "answer": "A 200 ml bottle of Daily Brew cold brew contains roughly **150 mg of caffeine**.",
+    "input_tokens": 1046,
+    "output_tokens": 76,
+    "latency_s": 0.616,
+    "good": true
+  },
+  {
+    "question": "What is the price of Classic six pack?",
+    "answer": "The Classic Cold Brew 6‑pack is priced at ₹540.",
+    "input_tokens": 1046,
+    "output_tokens": 82,
+    "latency_s": 0.585,
+    "good": true
+  },
+  {
+    "question": "How should I store coffee beans?",
+    "answer": "Coffee beans should be kept in an airtight container, away from direct sunlight and heat. Once you open a pack, use the beans within about 4 weeks for best flavor.",
+    "input_tokens": 1044,
+    "output_tokens": 136,
+    "latency_s": 0.632,
+    "good": true
+  },
+  {
+    "question": "What payment methods are accepted?",
+    "answer": "We accept UPI, credit/debit cards, and net banking for your purchases.",
+    "input_tokens": 1043,
+    "output_tokens": 60,
+    "latency_s": 0.585,
+    "good": true
+  },
+  {
+    "question": "Is shipping free on ₹600 orders?",
+    "answer": "Yes—shipping is free on orders of ₹499 or more, so a ₹600 order qualifies for free shipping.",
+    "input_tokens": 1045,
+    "output_tokens": 63,
+    "latency_s": 0.573,
+    "good": true
+  },
+  {
+    "question": "What is the first order offer?",
+    "answer": "The first‑order offer is a 15 % discount on your first eligible order. Just use the promo code **BREW15** at checkout. (Offers cannot be combined.)",
+    "input_tokens": 1044,
+    "output_tokens": 117,
+    "latency_s": 0.26,
+    "good": true
+  }
+]

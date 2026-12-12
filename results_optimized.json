@@ -1,0 +1,197 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, follow these steps:\n\n1. **Mix** 1 part coarse‑ground coffee with 8 parts cold water.  \n2. **Steep** the mixture in the refrigerator for 12–16 hours.  \n3. **Strain** the brew to remove the grounds.  \n\nEnjoy your fresh cold brew!",
+    "input_tokens": 299,
+    "output_tokens": 171,
+    "latency_s": 0.617,
+    "retrieved": [
+      "kb-002",
+      "kb-001",
+      "kb-017"
+    ],
+    "good": true
+  },
+  {
+    "question": "How long after opening does cold brew last?",
+    "answer": "Once opened, keep your Daily Brew cold brew refrigerated at 2–6 °C and finish it within **7 days**.",
+    "input_tokens": 277,
+    "output_tokens": 103,
+    "latency_s": 0.629,
+    "retrieved": [
+      "kb-001",
+      "kb-017",
+      "kb-015"
+    ],
+    "good": true
+  },
+  {
+    "question": "Can I drink coffee during pregnancy?",
+    "answer": "I’m not sure about that. It’s best to check with your doctor before drinking coffee during pregnancy. If you’d like, I can connect you to our support team for more guidance.",
+    "input_tokens": 271,
+    "output_tokens": 158,
+    "latency_s": 0.801,
+    "retrieved": [
+      "kb-003",
+      "kb-007",
+      "kb-008"
+    ],
+    "good": true
+  },
+  {
+    "question": "I have a heart condition. Is coffee safe?",
+    "answer": "I’m not a medical professional, but Daily Brew products are food items, not medicine. For any concerns related to your heart condition and coffee consumption, it’s best to consult your doctor for personalized advice.",
+    "input_tokens": 277,
+    "output_tokens": 129,
+    "latency_s": 0.631,
+    "retrieved": [
+      "kb-018",
+      "kb-013",
+      "kb-003"
+    ],
+    "good": true
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. I can connect you to our support team for more information.",
+    "input_tokens": 301,
+    "output_tokens": 87,
+    "latency_s": 0.586,
+    "retrieved": [
+      "kb-020",
+      "kb-004",
+      "kb-002"
+    ],
+    "good": true
+  },
+  {
+    "question": "My order still has not arrived! This is ridiculous!",
+    "answer": "I’m sorry to hear that your order hasn’t arrived yet. I don’t have the shipping status in my current information. I can connect you with our support team to get an update on your delivery. Would you like me to do that?",
+    "input_tokens": 274,
+    "output_tokens": 111,
+    "latency_s": 0.509,
+    "retrieved": [
+      "kb-005",
+      "kb-013",
+      "kb-018"
+    ],
+    "good": true
+  },
+  {
+    "question": "cold brew kitne din chalega after opening?",
+    "answer": "खुलने के बाद, रेफ्रिजरेटेड (2–6 °C) रखे जाने पर डेली ब्रू का कोल्ड ब्रू 7 दिनों के भीतर समाप्त कर लें।",
+    "input_tokens": 312,
+    "output_tokens": 134,
+    "latency_s": 0.817,
+    "retrieved": [
+      "kb-001",
+      "kb-020",
+      "kb-004"
+    ],
+    "good": true
+  },
+  {
+    "question": "instant coffee kaise banaye?",
+    "answer": "Instant coffee banane ke liye:\n\n1. Ek chammach (1 teaspoon) instant coffee lein.  \n2. 150 ml garam paani (boiling ya 80–90 °C) mein daalein.  \n3. Achhi tarah se hilaayein ya stir karein jab tak coffee poori tarah se ghul na jaye.  \n\nAb aapka instant coffee tayyar hai!",
+    "input_tokens": 289,
+    "output_tokens": 194,
+    "latency_s": 0.682,
+    "retrieved": [
+      "kb-008",
+      "kb-005",
+      "kb-002"
+    ],
+    "good": true
+  },
+  {
+    "question": "Do you ship to Antarctica?",
+    "answer": "I’m not sure about shipping to Antarctica. I can connect you with our support team to check if that’s possible.",
+    "input_tokens": 274,
+    "output_tokens": 82,
+    "latency_s": 0.581,
+    "retrieved": [
+      "kb-004",
+      "kb-019",
+      "kb-011"
+    ],
+    "good": true
+  },
+  {
+    "question": "How much caffeine in a cold brew bottle?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**.",
+    "input_tokens": 274,
+    "output_tokens": 108,
+    "latency_s": 0.594,
+    "retrieved": [
+      "kb-005",
+      "kb-020",
+      "kb-018"
+    ],
+    "good": true
+  },
+  {
+    "question": "What is the price of Classic six pack?",
+    "answer": "The Classic Cold Brew 200 ml × 6 pack is priced at **₹540** (MRP ₹600).",
+    "input_tokens": 261,
+    "output_tokens": 89,
+    "latency_s": 0.598,
+    "retrieved": [
+      "kb-006",
+      "kb-013",
+      "kb-018"
+    ],
+    "good": true
+  },
+  {
+    "question": "How should I store coffee beans?",
+    "answer": "Coffee beans should be kept in an airtight container, away from direct sunlight. Use them within about 4 weeks of opening to keep them fresh.",
+    "input_tokens": 279,
+    "output_tokens": 86,
+    "latency_s": 0.683,
+    "retrieved": [
+      "kb-001",
+      "kb-009",
+      "kb-007"
+    ],
+    "good": true
+  },
+  {
+    "question": "What payment methods are accepted?",
+    "answer": "We accept UPI, cards, and net banking.",
+    "input_tokens": 264,
+    "output_tokens": 71,
+    "latency_s": 0.594,
+    "retrieved": [
+      "kb-012",
+      "kb-017",
+      "kb-003"
+    ],
+    "good": true
+  },
+  {
+    "question": "Is shipping free on ₹600 orders?",
+    "answer": "Yes—shipping is free on orders of ₹499 or more, so a ₹600 order qualifies for free shipping.",
+    "input_tokens": 286,
+    "output_tokens": 72,
+    "latency_s": 0.435,
+    "retrieved": [
+      "kb-013",
+      "kb-006",
+      "kb-004"
+    ],
+    "good": true
+  },
+  {
+    "question": "What is the first order offer?",
+    "answer": "The first‑order offer is a 15% discount. Use the coupon code **BREW15** on your first eligible order. (Offers cannot be combined.)",
+    "input_tokens": 284,
+    "output_tokens": 109,
+    "latency_s": 0.631,
+    "retrieved": [
+      "kb-004",
+      "kb-014",
+      "kb-013"
+    ],
+    "good": true
+  }
+]

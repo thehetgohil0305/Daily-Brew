@@ -1,0 +1,44 @@
+{
+  "id": "hazelnut",
+  "name": "Daily Brew Hazelnut Cold Brew, 200 ml × 6 pack",
+  "price": 585,
+  "mrp": 650,
+  "description": "Smooth cold brew with a nutty aroma.",
+  "benefits": [
+    "Ready to serve",
+    "Six convenient 200 ml bottles",
+    "Slow-steeped coffee"
+  ],
+  "ingredients": "Coffee, water and hazelnut flavouring",
+  "serving": "Serve chilled, over ice or with milk.",
+  "faqs": [
+    {
+      "question": "How should I store it?",
+      "answer": "Refrigerate at 2–6°C."
+    },
+    {
+      "question": "How long after opening?",
+      "answer": "Finish within 7 days."
+    },
+    {
+      "question": "How many bottles are included?",
+      "answer": "Six 200 ml bottles."
+    },
+    {
+      "question": "When will my order arrive?",
+      "answer": "Delivery takes 3–7 business days depending on pin code."
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Demo reviewer A",
+      "rating": 5,
+      "text": "Convenient pack and smooth taste."
+    },
+    {
+      "name": "Demo reviewer B",
+      "rating": 4,
+      "text": "Enjoyed it chilled over ice."
+    }
+  ]
+}
