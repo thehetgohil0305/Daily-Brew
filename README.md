@@ -1,4 +1,4 @@
-# Daily Brew — Parts A, B and C
+# Daily Brew
 
 ## Run locally (Windows PowerShell)
 Requires Python 3.10+ and Node 20+.
