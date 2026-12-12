@@ -29,8 +29,8 @@ Review every answer against eval/expected.md. Results are saved incrementally; d
 
 | Version | Avg input | Avg output | INR / 1000 | Avg latency (s) | Good / 15 |
 |---|---:|---:|---:|---:|---:|
-| Baseline | Pending | Pending | Pending | Pending | Pending |
-| Optimized | Pending | Pending | Pending | Pending | Pending |
+| Baseline | 1045.0 | 119.6 | Not configured | 0.576 | 15/15 |
+| Optimized | 281.47 | 113.6 | Not configured | 0.626 | 15/15 |
 
 BM25 sends at most three entries, reducing prompt size without changing model. Hinglish synonym expansion is deliberately small; evaluate retrieval failures and medical safety. The additional KB entries are fictional policies. No live API results are included.
 
